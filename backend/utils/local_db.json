@@ -1,0 +1,58 @@
+{
+    "users": [
+        {
+            "id": 100,
+            "name": "Demo User",
+            "email": "user@smartpark.com",
+            "password": "$2b$12$GoSn6AQ75NO87m0VAA5g7OKAmoGma9Dmb4odtRdgqgevBovg8/8Mu",
+            "phone": "1234567890"
+        }
+    ],
+    "admins": [
+        {
+            "id": 1,
+            "username": "admin@smartpark.com",
+            "password": "$2b$12$EErwaIzBTlIjYPJNBUoTGegEg8YkexSGmAFw3Hn16JZ2xVRvbhfLW"
+        }
+    ],
+    "slots": [
+        {
+            "id": 1,
+            "slot_name": "B-A1",
+            "floor": "F1",
+            "block": "Block-A",
+            "type": "Bike",
+            "category": "Normal",
+            "status": "Available"
+        },
+        {
+            "id": 2,
+            "slot_name": "B-V1",
+            "floor": "F1",
+            "block": "Block-A",
+            "type": "Bike",
+            "category": "VIP",
+            "status": "Available"
+        },
+        {
+            "id": 3,
+            "slot_name": "C-A1",
+            "floor": "F1",
+            "block": "Block-B",
+            "type": "Car",
+            "category": "Normal",
+            "status": "Available"
+        },
+        {
+            "id": 4,
+            "slot_name": "C-V1",
+            "floor": "F1",
+            "block": "Block-B",
+            "type": "Car",
+            "category": "VIP",
+            "status": "Available"
+        }
+    ],
+    "bookings": [],
+    "payments": []
+}
